@@ -50,7 +50,7 @@ devpi-plumber==0.7.0
     #   -r requirements.in
 devpi-server==6.20.3
     # via devpi-plumber
-docutils==0.23
+docutils==0.23.1
     # via readme-renderer
 entry-points-txt==0.3.0
     # via wheel-inspect
